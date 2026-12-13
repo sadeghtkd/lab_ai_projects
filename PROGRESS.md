@@ -1,0 +1,14 @@
+# 📈 ML Experiment Progress Log
+
+This file tracks detailed information about each daily ML experiment.
+
+---
+
+<!-- New entries are appended below this line -->
+
+## 2026-12-13 — Linear Regression from Scratch
+- **Level:** Beginner
+- **Concepts:** linear regression, gradient descent, mean squared error, parameter optimization, synthetic data generation
+- **GitHub Repo:** https://github.com/sadeghtkd/ml-experiment-2026-12-13-linear-regression
+- **Files:** main.py, model.py, utils.py, requirements.txt, README.md, .gitignore
+- **Status:** ✅ Tested locally, awaiting manual GitHub repo creation
